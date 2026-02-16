@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Outfit', sans-serif;
+    font-size: 18px;
+}
+
+:root{
+    --blue-500: hsl(215, 51%, 70%);
+    --cyan-400: hsl(178, 100%, 50%);
+    --blue-950-main-bg: hsl(217, 54%, 11%);
+    --blue-900-card-bg: hsl(216, 50%, 16%);
+    --blue-800-line: hsl(215, 32%, 27%);
+    --white: hsl(0, 0%, 100%);
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--blue-950-main-bg);
+}
+
+.card{
+    width: 375px;
+    padding: 30px;
+    background-color: var(--blue-900-card-bg);
+    border-radius: 18px;
+}
+
+.card-header{
+    margin-bottom: 20px;
+}
+
+.card-header img{
+    width: 100%;
+    border-radius: 12px;
+}
+
+h1{
+    color: var(--white);
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+
+p{
+    color: var(--blue-500);
+}
+
+.card-price{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display:flex;
+    gap: 10px;
+    justify-content: space-between;
+}
+
+.price , .time{
+    display: flex;
+    align-items: center;
+    gap:10px;
+}
+.price img, .time img{
+    width: auto;
+    height: 20px;
+}
+.price p{
+    color: var(--cyan-400);
+    font-weight: 500;
+}
+
+.card-body{
+    margin-bottom: 20px;
+    border-bottom: 1px solid var(--blue-800-line);
+}
+.card-footer{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.card-footer img{
+    width: 40px;
+    border: 1px solid var(--white);
+    border-radius: 100%;
+}
+
+.card-footer span{
+    color: var(--white);
+}
+
+/*active states*/
+h1:hover{
+    color: var(--cyan-400);
+    cursor: pointer;
+}
+.card-footer span:hover{
+    color: var(--cyan-400);
+    cursor: pointer;
+}
